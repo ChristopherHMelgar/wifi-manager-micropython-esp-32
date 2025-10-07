@@ -11,6 +11,7 @@ Permite que el usuario:
 
 ## 🧠 Estructura general del proyecto
 
+```text
 ESP32/
 ├── boot.py # Punto de entrada, inicia setup o main
 ├── main.py # App principal (si ya hay Wi-Fi configurado)
@@ -20,7 +21,7 @@ ESP32/
 │ └── wifi_service.py # Manejo de Wi-Fi STA/AP y escaneo
 └── ui/
 └── templates.py # HTML y CSS embebido, layout responsivo
-
+```
 
 ---
 
